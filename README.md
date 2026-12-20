@@ -1,4 +1,4 @@
-# desafio-final
+# Desafio-final
 
 - DIO Agent — Análise de Vulnerabilidades
 
@@ -6,27 +6,19 @@
 
 - Objetivos
  - Oferecer uma especialização ao agente de ia.
-   - 
+    Análise de vulnerabilidades:
+    - Identificar falhas em códigos.
+    - Avaliar impacto e severidade.
+    - Recomendar correções.
+    - Validar se a correção funcionou.
 
 - Tecnologias e ferramentas utilizadas
  - Hermes Agent
  - DIO Agent
  - GitHub
 
+- Personalização do agente
+ Foram realizadas alterações nos arquivos "agent/persona.md"	para torná-lo um mentor investigativo, didático e defensivo, e "agent/knowledge/security-basics.md" para melhorar os conceitos de segurança.
 
-
-### 5. Personalização do agente
-
-Foram realizadas alterações nos arquivos `persona.md` e `AGENTS.md` para integrar a nova especialização ao comportamento do agente.
-
-
-
-## Conclusão
-
-O desenvolvimento deste projeto permitiu aprofundar conhecimentos sobre análise de vulnerabilidades, segurança de aplicações e especialização de agentes de inteligência artificial.
-
-Além da implementação técnica, o desafio demonstrou como instruções, arquivos de conhecimento e personalização podem modificar o comportamento de um agente para torná-lo mais especializado em determinada área.
-
----
-
-**Projeto desenvolvido como parte do bootcamp de Cibersegurança da DIO.**
+- Conclusão
+ Além da implementação técnica, o desafio demonstrou como instruções, arquivos de conhecimento e personalização podem modificar o comportamento de um agente para torná-lo mais especializado em determinada área.
